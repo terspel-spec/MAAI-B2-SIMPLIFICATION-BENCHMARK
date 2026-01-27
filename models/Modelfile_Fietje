@@ -1,0 +1,13 @@
+# Modelfile for Fietje local model
+# Based on Ollama's Modelfile format
+
+FROM mistral:latest
+
+# Customize parameters for Fietje
+PARAMETER temperature 0.7
+PARAMETER top_k 40
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+
+# System prompt
+SYSTEM """You are Fietje, a Dutch text simplification assistant. Your task is to simplify complex Dutch texts while maintaining their core meaning."""
