@@ -1,6 +1,6 @@
 import spacy
 from rouge_score import rouge_scorer
-import re
+from lint_ii import ReadabilityAnalysis
 
 class B1Evaluator:
     def __init__(self):
@@ -16,32 +16,15 @@ class B1Evaluator:
 
     def calculate_lint2(self, text):
         """
-        Benadering van LiNT-II score (Leesbaarheid).
+        LiNT-II score (Leesbaarheid) via lint_ii.
         Lager is makkelijker.
         """
-        doc = self.nlp(text)
-        sentences = list(doc.sents)
-        if not sentences: return 0
-        
-        num_sentences = len(sentences)
-        num_words = len([token for token in doc if not token.is_punct])
-        
-        # Gemiddelde zinslengte
-        avg_sent_len = num_words / num_sentences
-        
-        # Lettergreep telling (simpele heuristiek)
-        long_words = 0
-        for token in doc:
-            if len(token.text) > 6: # Ruwe aanname voor complex woord
-                long_words += 1
-        
-        perc_long_words = (long_words / num_words) * 100 if num_words > 0 else 0
-        
-        # Vereenvoudigde LiNT formule (benadering)
-        # Score = -11 + 2.5 * (avg_sent_len) + 20.3 * (perc_long_words/100)
-        # NB: Echte LiNT is complexer, maar dit geeft een indicatie
-        score = -11 + (2.5 * avg_sent_len) + (0.2 * perc_long_words)
-        return round(score, 2)
+        try:
+            analysis = ReadabilityAnalysis.from_text(text)
+            return analysis.lint.score
+        except Exception as e:
+            print(f"Error calculating LiNT-II score: {e}")
+            return None
 
     def check_ner_preservation(self, source, generated):
         """Hoeveel procent van de namen/data uit de bron zit in de output?"""
@@ -90,7 +73,7 @@ class B1Evaluator:
         
         return {
             "rouge_l": round(rouge_l, 3),
-            "lint2": lint_score,
+            "lint2": round(lint_score, 2) if lint_score is not None else None,
             "ner_preservation": round(ner_score, 3),
             "passive_rate": round(passive_rate, 3)
         }

@@ -38,6 +38,7 @@ wheels/
 data/raw/*
 data/vectordb/
 data/output/
+data/markdown/
 
 # ChromaDB
 *.db

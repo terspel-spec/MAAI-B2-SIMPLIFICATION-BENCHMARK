@@ -214,11 +214,12 @@ generator = RAGGenerator("fietje")  # Initialize with model key
 - Uses F-measure (harmonic mean of precision/recall)
 
 #### 2. **LiNT-II Score** (`lint2`)
-- Approximates Dutch readability scoring
-- Based on:
-  - Average sentence length
-  - Percentage of long words (>6 chars)
-- Formula: `-11 + (2.5 × avg_sent_len) + (0.2 × perc_long_words)`
+- Uses the **original LiNT-II implementation** via the `lint_ii` package
+- Calculation:
+    ```python
+    analysis = ReadabilityAnalysis.from_text(text)
+    lint_score = analysis.lint.score
+    ```
 - **Lower scores = easier to read** (B1 target)
 
 #### 3. **NER Preservation** (`ner_preservation`)
@@ -231,7 +232,7 @@ generator = RAGGenerator("fietje")  # Initialize with model key
 - Range: 0-1 (0 = all active voice, preferred for B1)
 - Identifies complex sentence structures
 
-**Dependencies:** `spacy`, `rouge_score`
+**Dependencies:** `spacy`, `rouge_score`, `lint_ii`
 
 **⚠️ Logical Issues:**
 1. **Spacy Model Dependency** - Installation requires manual step:
@@ -240,15 +241,12 @@ generator = RAGGenerator("fietje")  # Initialize with model key
    ```
    This is done but worth documenting. If missing, falls back to blank tokenizer (no linguistic analysis).
 
-2. **LiNT-II Approximation** - Current formula is simplified:
-   ```python
-   score = -11 + (2.5 * avg_sent_len) + (0.2 * perc_long_words)
-   ```
-   Real LiNT-II is more complex (uses syllable counts, different weights). Consider using `textstat` library:
-   ```python
-   import textstat
-   # For Dutch, use Flesch-Kincaid or adapt metrics
-   ```
+2. **LiNT-II Implementation** - Uses `lint_ii` for the official score:
+    ```python
+    analysis = ReadabilityAnalysis.from_text(text)
+    lint_score = analysis.lint.score
+    ```
+    Ensure `lint_ii` is installed in the environment.
 
 3. **Passive Voice Detection** - Very crude heuristic:
    ```python
