@@ -1,0 +1,81 @@
+file	line_index	sentence_index	sentence
+WMO10.docx	0	0	Geachte mevrouw De Vries-Jansen,
+WMO10.docx	1	0	Op [datum afspraak] hebben wij met u een gesprek gehad.
+WMO10.docx	1	1	Op 1 januari 2019 vroeg u één of meerdere voorzieningen aan.
+WMO10.docx	1	2	In deze brief leest u ons besluit.
+WMO10.docx	2	0	Wat hebben wij besloten?
+WMO10.docx	3	0	U ontvangt de indicatie voor ondersteuning.
+WMO10.docx	3	1	U ontvangt deze ondersteuning ‘in natura’, dus van een organisatie die een contract heeft met de gemeente.
+WMO10.docx	3	2	AlgVerordeningZINWL
+WMO10.docx	4	0	Hieronder leest u de belangrijkste gegevens van de ondersteuning die u ontvangt.
+WMO10.docx	5	0	Toewijzingnummer: 1002380
+WMO10.docx	6	0	Voorziening: Hulp bij het huishouden (HH1)
+WMO10.docx	7	0	Ingangsdatum: 1 december 2011
+WMO10.docx	8	0	Einddatum: 30 november 2012
+WMO10.docx	9	0	Zorgaanbieder: ZorgNed BV
+WMO10.docx	10	0	De daadwerkelijke kosten voor deze maatwerkvoorziening bedragen 1,00 per maand.
+WMO10.docx	11	0	Verzorging van de ondersteuning?
+WMO10.docx	12	0	Wij stellen de zorgaanbieder op de hoogte van dit besluit.
+WMO10.docx	12	1	De zorgaanbieder stemt de concrete invulling van de ondersteuning met u af.
+WMO10.docx	13	0	[Verwijderen indien GEEN hbh]
+WMO10.docx	14	0	Bij deze brief sturen wij u een overzicht met de verdeling van de huishoudelijke taken.
+WMO10.docx	14	1	Hierin leest u welke taken de zorgaanbieder van u overneemt en hoe vaak deze worden uitgevoerd.
+WMO10.docx	14	2	De zorgaanbieder ontvangt een kopie van dit overzicht.
+WMO10.docx	15	0	De toelichting...
+WMO10.docx	16	0	Hoeveel betaalt u per maand?
+WMO10.docx	17	0	U betaalt een maximale eigen bijdrage van € 21 per maand.
+WMO10.docx	17	1	Dit staat in artikel 1 van Besluit maatschappelijke ondersteuning gemeente Wormerland 2025.
+WMO10.docx	17	2	De eigen bijdrage kan in de toekomst aangepast of geïndexeerd worden.
+WMO10.docx	17	3	Dit staat in artikel 2.1.4a en 2.1.4b van de Wmo 2015.
+WMO10.docx	17	4	Het CAK zal u hierover bijtijds een brief sturen, wij sturen u hiervoor geen nieuwe beschikking.
+WMO10.docx	18	0	Maken meer personen in uw huishouden gebruik van een Wmo voorziening?
+WMO10.docx	18	1	Dan betaalt u samen € 21 per maand.
+WMO10.docx	18	2	U betaalt de eigen bijdrage zolang u gebruik maakt van Wmo ondersteuning.
+WMO10.docx	18	3	U betaalt nooit meer dan de kostprijs van een maatwerkvoorziening.
+WMO10.docx	19	0	Er zijn uitzonderingen: bent u getrouwd of heeft u een partner en heeft minimaal één van u nog niet de AOW-leeftijd bereikt?
+WMO10.docx	19	1	Dan betaalt u geen eigen bijdrage voor de Wmo.
+WMO10.docx	19	2	U betaalt ook geen eigen bijdrage voor de Wmo als u al een bijdrage betaalt voor de Wet langdurige zorg (Wlz).
+WMO10.docx	20	0	Het CAK (Centraal Administratie Kantoor) int deze bijdrage voor gemeente Wormerland.
+WMO10.docx	20	1	U ontvangt een brief van het CAK met uitleg.
+WMO10.docx	20	2	Het CAK stuurt u ook elke maand een factuur.
+WMO10.docx	21	0	Belangrijk
+WMO10.docx	22	0	Uw situatie kan veranderen.
+WMO10.docx	22	1	U bent verplicht ons altijd alle informatie te geven, die van belang is voor uw recht op een maatwerkvoorziening.
+WMO10.docx	22	2	Wijzigingen in uw omstandigheden, zoals bijvoorbeeld een verhuizing of veranderingen in uw persoonlijke situatie, moeten daarom altijd en zo snel mogelijk aan ons worden doorgegeven.
+WMO10.docx	23	0	U bent zelf verantwoordelijk om, acht weken voor het verlopen van uw indicatie, verlenging van uw maatwerkvoorziening aan te vragen.
+WMO10.docx	24	0	Indien u van mening bent dat uw indicatie van de maatwerkvoorziening niet meer toereikend is, dient u eerst contact op te nemen met uw zorgaanbieder om te bespreken of binnen uw huidige indicatie uitbreidingsmogelijkheden zijn.
+WMO10.docx	25	0	Wanneer kunnen wij dit besluit weer intrekken?
+WMO10.docx	26	0	Wij kunnen het besluit om u een maatwerkvoorziening te geven weer intrekken.
+WMO10.docx	27	0	Dit kan als:
+WMO10.docx	28	0	u niet meer voldoet aan de voorwaarden om in aanmerking te komen voor een maatwerkvoorziening;
+WMO10.docx	29	0	blijkt dat u ons onjuiste of onvolledige informatie heeft gegeven, waardoor wij een verkeerde beslissing hebben genomen;
+WMO10.docx	30	0	blijkt dat u de maatwerkvoorziening niet langer nodig heeft of geen gebruik ervan maakt.
+WMO10.docx	31	0	Persoonlijke gegevens
+WMO10.docx	32	0	De gemeente verwerkt persoonlijke gegevens zoals dat staat beschreven in de Wmo 2015 en de AVG (artikel 6, lid 1e).
+WMO10.docx	32	1	Wij zullen deze gegevens niet langer bewaren dan noodzakelijk.
+WMO10.docx	32	2	Voor meer informatie kijkt u op , zoekterm “privacy”.
+WMO10.docx	33	0	Bezwaar
+WMO10.docx	34	0	Bent u het niet eens met dit besluit?
+WMO10.docx	34	1	Neem dan contact met de kwaliteitsmedewerker van het team Wmo.
+WMO10.docx	34	2	Wij bespreken de situatie met u en zoeken samen naar een oplossing.
+WMO10.docx	35	0	U kunt ons op werkdagen bereiken van 8:30 tot 11:30 uur op telefoonnummer
+WMO10.docx	36	0	075-651 21 00 of via .
+WMO10.docx	37	0	Wij gaan er vanuit dat wij telefonisch met u tot een oplossing kunnen komen.
+WMO10.docx	37	1	Mocht dit toch niet lukken, dan kunt u een bezwaar indienen.
+WMO10.docx	37	2	Let op, dit kan alleen schriftelijk en binnen zes weken na ontvangst van de beschikking.
+WMO10.docx	37	3	In het bezwaarschrift zet u:
+WMO10.docx	38	0	een beschrijving van het besluit waar u bezwaar tegen maakt;
+WMO10.docx	39	0	waarom u het niet eens bent met het besluit;
+WMO10.docx	40	0	briefdatum, uw naam, adres en handtekening;
+WMO10.docx	41	0	als iemand anders namens u bezwaar indient, stuurt u een machtiging mee waarin u deze persoon toestemming geeft om u te vertegenwoordigen in de bezwaarprocedure.
+WMO10.docx	42	0	Stuur ook altijd een kopie mee van het besluit waartegen u bezwaar maakt.
+WMO10.docx	42	1	Het gemotiveerde bezwaarschrift kunt u afgeven aan de balie van het gemeentehuis, of opsturen naar Burgemeester en wethouders, postbus 20, 1530 AA Wormer.
+WMO10.docx	43	0	Vragen
+WMO10.docx	44	0	Heeft u vragen?
+WMO10.docx	44	1	Neemt u dan gerust contact met ons op.
+WMO10.docx	44	2	U kunt ons bereiken op werkdagen van 8.30 uur tot 11.30 uur op telefoonnummer 075-651 2100.
+WMO10.docx	45	0	Met vriendelijke groet,
+WMO10.docx	46	0	Namens burgemeester en wethouders van Wormerland
+WMO10.docx	49	0	W.
+WMO10.docx	49	1	Kuipers
+WMO10.docx	50	0	Afdelingshoofd Samenleving

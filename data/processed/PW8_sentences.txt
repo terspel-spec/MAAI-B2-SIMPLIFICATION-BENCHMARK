@@ -1,0 +1,51 @@
+file	line_index	sentence_index	sentence
+PW8.docx	0	0	U ontvangt een uitkering voor levensonderhoud op grond van de Participatiewet (PW).
+PW8.docx	0	1	Wij nodigen u beiden hierbij uit voor een heronderzoek.
+PW8.docx	0	2	Een dergelijk heronderzoek vindt periodiek plaats om vast te stellen of uw recht op uitkering onveranderd is.
+PW8.docx	1	0	U wordt verwacht op: DAG en DATUM om TIJD uur in het gemeentehuis van Wormerland.
+PW8.docx	1	1	U heeft dit gesprek met NAAM.
+PW8.docx	2	0	Wij vragen u de volgende documenten mee te nemen:
+PW8.docx	3	0	Volledig ingevuld en ondertekend heronderzoeksformulier (zie bijlage);
+PW8.docx	4	0	Wij vragen u de volgende documenten naar ons toe te mailen:
+PW8.docx	5	0	Alle bewijsstukken zoals vermeld in de bijlage, zodat wij deze
+PW8.docx	6	0	minimaal 1 dag voor de afspraakdatum in ons bezit hebben.
+PW8.docx	7	0	U kunt deze mailen naar wiz@over-gemeenten.nl
+PW8.docx	8	0	Indien wij de gevraagde bewijsstukken niet op tijd ontvangen, zijn wij genoodzaakt om een nieuwe afspraak in te plannen en kan de ingeplande afspraak niet doorgaan.
+PW8.docx	9	0	Het gesprek duurt ongeveer 45 minuten.
+PW8.docx	10	0	Indien u niet verschijnt op de bovengenoemde afspraak met de gevraagde documenten, zullen wij het recht op bijstand ingevolge artikel 54 lid 1 Participatiewet opschorten.
+PW8.docx	11	0	U ontvangt daarover dan een nieuwe brief van ons, waarin wij u nog éénmaal uitnodigen om uw verzuim te herstellen.
+PW8.docx	12	0	Doet u dat echter wederom niet, niet tijdig of niet volledig, dan wordt ingevolge artikel 54 lid 3 Participatiewet uw recht op bijstand herzien dan wel ingevolge artikel 54 lid 4 Participatiewet uw recht op bijstand ingetrokken.
+PW8.docx	13	0	Heeft u hulp nodig bij het invullen van het formulier?
+PW8.docx	14	0	Indien u hulp nodige heeft bij het invullen van het formulier, kom dan langs op het gratis inloopspreekuur van het Sociaal Team Wormerland.
+PW8.docx	14	1	Het inloopspreekuur is open op dinsdagen, woensdag en donderdagen van 13.30 - 16.00 uur.
+PW8.docx	15	0	U kunt het sociaal team ook bellen, dit kan op dinsdag, woensdag én donderdag tussen 13:30 en 16:00 uur op telefoonnummer 06-5807 6672.
+PW8.docx	16	0	De locatie van het Sociaal Team Wormerland is in de Omslag, Faunastraat 68 te Wormer.
+PW8.docx	17	0	Verplichtingen
+PW8.docx	18	0	U bent verplicht direct alles te melden wat van invloed kan zijn op uw uitkering.
+PW8.docx	18	1	Als u daarvan bewijsstukken heeft, laat u ons die zien.
+PW8.docx	18	2	U verleent ook alle medewerking die nodig is om de wet te kunnen uitvoeren.
+PW8.docx	18	3	Dat is bepaald in artikel 17 Participatiewet.
+PW8.docx	19	0	Wat moet u in ieder geval doen?
+PW8.docx	20	0	U geeft wijzingen in persoonlijke, gezins- of financiële situatie door.
+PW8.docx	20	1	U werkt mee te
+PW8.docx	21	0	werken aan periodieke heronderzoeken.
+PW8.docx	22	0	Voor het doen van vrijwilligerswerk of het volgen van een opleiding dient u
+PW8.docx	23	0	toestemming te vragen.
+PW8.docx	24	0	Voor verblijf in het buitenland (bijvoorbeeld als u op vakantie gaat) vraagt u eerst
+PW8.docx	25	0	toestemming.
+PW8.docx	25	1	U doet dat tenminste vier weken voordat u naar het buitenland vertrekt.
+PW8.docx	26	0	Heeft u nog vragen?
+PW8.docx	27	0	Indien u op dit tijdstip verhinderd bent of nog andere vragen heeft, dan kunt u van maandag tot en met donderdag contact opnemen met het team Maatschappelijke Participatie, bereikbaar van 08:30 uur tot 11:30 uur op telefoonnummer 075-6512100.
+PW8.docx	28	0	Met vriendelijke groet,
+PW8.docx	29	0	Namens burgemeester en wethouders van Wormerland,
+PW8.docx	30	0	Bijlage:
+PW8.docx	31	0	Heronderzoeksformulier
+PW8.docx	32	0	Bewijzen formulier heronderzoek
+PW8.docx	33	0	Bewijzen formulier: heronderzoek
+PW8.docx	34	0	Wij verzoeken u voor het heronderzoek de volgende documenten mee te nemen:
+PW8.docx	36	0	Uw identiteitsbewijs (paspoort, gemeentelijk ID, verblijfsdocument);
+PW8.docx	37	0	Afschriften van uw spaar en bankrekening van u en uw echtgenoot/ partner en uw
+PW8.docx	38	0	minderjarige kinderen over de laatste drie maanden;
+PW8.docx	39	0	Bewijsstukken overig vermogen (spaarbrieven, effecten, koopsompolissen e.d.)
+PW8.docx	40	0	Bewijzen van schulden;
+PW8.docx	41	0	Beschikking Belastingdienst omtrent heffingskortingen.

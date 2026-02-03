@@ -1,0 +1,23 @@
+file	line_index	sentence_index	sentence
+WMO8.docx	0	0	Geachte mevrouw De Vries-Jansen,
+WMO8.docx	1	0	U heeft een indicatie voor aanvullend openbaar vervoer (AOV).
+WMO8.docx	1	1	Vanaf 1 augustus 2022 gaat Noot Personenvervoer het AOV verzorgen voor de gemeente Wormerland.
+WMO8.docx	1	2	Uw oude AOV-pas is vanaf deze datum niet meer geldig.
+WMO8.docx	2	0	In onze administratie zien wij dat u de afgelopen jaren geen gebruik heeft gemaakt van het AOV.
+WMO8.docx	2	1	Daarom willen wij uw indicatie beëindigen.
+WMO8.docx	3	0	Wilt u gebruik blijven maken van het AOV, stuur dan de antwoordstrook onderaan deze brief voor 1 september 2022 naar ons terug.
+WMO8.docx	3	1	Dat kunt u doen met de bijgevoegde retourenvelop.
+WMO8.docx	3	2	Zodra wij antwoord van u ontvangen hebben, laten wij een nieuwe pas naar u toesturen.
+WMO8.docx	4	0	Hebben wij na 1 september 2022 geen reactie van u ontvangen, dan gaan wij er vanuit dat u geen gebruik meer wil maken van het AOV en stoppen wij uw indicatie.
+WMO8.docx	4	1	Mocht u op een later moment alsnog gebruik willen maken van het AOV, dan kunt u daarvoor een nieuwe melding indienen.
+WMO8.docx	5	0	Vragen
+WMO8.docx	6	0	Heeft u vragen en vindt u het antwoord niet in deze brief?
+WMO8.docx	6	1	Neem dan gerust contact met ons op.
+WMO8.docx	6	2	U kunt ons op werkdagen bereiken van 8:30 tot 11:30 uur op telefoonnummer 075-651 21 00 of via .
+WMO8.docx	7	0	Vriendelijke groeten
+WMO8.docx	8	0	Namens het college van burgemeester en wethouders
+WMO8.docx	9	0	N.
+WMO8.docx	9	1	Vuijst
+WMO8.docx	10	0	Kwaliteitsmedewerker Wmo
+WMO8.docx	11	0	-------------------------------------------------------------------------------------------------
+WMO8.docx	12	0	Ik wil gebruik blijven maken van het AOV en ontvang daarom graag een nieuwe pas.

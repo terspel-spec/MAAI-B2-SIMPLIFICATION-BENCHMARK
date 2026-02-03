@@ -1,0 +1,47 @@
+file	line_index	sentence_index	sentence
+PW11.docx	0	0	Op 27 november 2024 heeft u een aanvraag ingediend voor een uitkering op grond van de Participatiewet (PW).
+PW11.docx	1	0	Voordat we u uitnodigen voor een intakegesprek hebben wij gegevens van u nodig.
+PW11.docx	2	0	Opschorting beslistermijn aanvraag:
+PW11.docx	3	0	Omdat wij nog niet alle bewijsstukken van u hebben, kunnen wij uw aanvraag nog niet beoordelen.
+PW11.docx	3	1	Ingevolge artikel 54 lid 1 Participatiewet wordt de beslistermijn op uw aanvraag opgeschort met ingang van 16 januari 2025.
+PW11.docx	4	0	Hersteltermijn
+PW11.docx	5	0	Wij stellen u in de gelegenheid om de gegevens aan te leveren.
+PW11.docx	5	1	Wij verzoeken u de gevraagde bewijsstukken vóór 30 januari 2025 aan te leveren.
+PW11.docx	6	0	U kunt de stukken als volgt inleveren:
+PW11.docx	7	0	Bij de receptie;
+PW11.docx	8	0	Mailen naar wiz@over-gemeenten.nl t.a.v.
+PW11.docx	8	1	NUMMER
+PW11.docx	9	0	Uploaden vanuit uw NUMMER
+PW11.docx	10	0	Welke bewijsstukken
+PW11.docx	11	0	U wordt verzocht onderstaande bewijsstukken aan te leveren.
+PW11.docx	11	1	Als u een partner heeft dan geldt dit voor u beiden.
+PW11.docx	12	0	uw geldig identiteitsbewijs (paspoort, ID-kaart, verblijfsdocument);
+PW11.docx	13	0	afschriften van alle bank- en spaarrekening(en) van de laatste drie maanden
+PW11.docx	14	0	voorschot beschikking Belastingdienst toeslagen;
+PW11.docx	15	0	voorlopige aanslag Belastingdienst heffingskortingen;
+PW11.docx	16	0	CV;
+PW11.docx	17	0	bewijzen van sollicitaties;
+PW11.docx	18	0	huur- of koopovereenkomst;
+PW11.docx	19	0	gegevens zorgverzekering.
+PW11.docx	20	0	Indien van toepassing:
+PW11.docx	21	0	bewijzen van schulden;
+PW11.docx	22	0	afschriften overig vermogen (spaarbrieven, effecten, koopsompolissen e.d.);
+PW11.docx	23	0	arbeidsovereenkomst (datum indiensttreding);
+PW11.docx	24	0	ontslagbrief;
+PW11.docx	25	0	bewijs beëindiging inkomen (arbeid of uitkering);
+PW11.docx	26	0	in/uitschrijving Kamer van Koophandel;
+PW11.docx	27	0	beschikking toekenning/beëindiging studiefinanciering of Werkloosheidsuitkering;
+PW11.docx	28	0	eventuele huurovereenkomst met medebewoners;
+PW11.docx	29	0	polis uitvaartverzekering/levensverzekering;
+PW11.docx	30	0	koopovereenkomst woning, overzicht restant hypotheek, rente- en aflossingsplicht,
+PW11.docx	31	0	laatste taxatierapport of laatste aanslag Wet Onroerende Zaken (WOZ).
+PW11.docx	32	0	Indien u niet meer in het bezit bent van de bewijsstukken dient u deze op te vragen.
+PW11.docx	33	0	Hoe gaat het nu verder?
+PW11.docx	34	0	Indien u de gevraagde bewijsstukken niet of niet tijdig overlegd, kan dit betekenen dat uw aanvraag voor een uitkering ingevolge de Participatiewet buiten behandeling gesteld wordt, artikel 4:5 Algemene wet Bestuursrecht (AwB).
+PW11.docx	35	0	Heeft u nog vragen?
+PW11.docx	36	0	Indien u na het lezen van deze informatie nog vragen heeft, dan kunt u van maandag tot en met donderdag contact opnemen met het team Maatschappelijke Participatie, bereikbaar van 08:30 uur tot 11:30 uur op telefoonnummer 075-6512100.
+PW11.docx	37	0	Hoogachtend,
+PW11.docx	38	0	Namens de burgemeester en wethouders van gemeente Wormerland,
+PW11.docx	39	0	W.
+PW11.docx	39	1	Kuipers
+PW11.docx	40	0	Afdelingshoofd Samenleving

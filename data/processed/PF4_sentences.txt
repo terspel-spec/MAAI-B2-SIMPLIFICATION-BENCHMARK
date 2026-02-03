@@ -1,0 +1,12 @@
+file	line_index	sentence_index	sentence
+PF4.docx	0	0	Wij hebben een verzoek ontvangen voor het afgeven van een fiets vanuit het Participatiebudget.
+PF4.docx	0	1	Deze fiets is uitsluitend bestemd voor eigen gebruik.
+PF4.docx	1	0	De gemeente Zaanstad zal contact met u opnemen via voor het maken van een afspraak zodra er een fiets beschikbaar is.
+PF4.docx	2	0	U dient de fiets persoonlijk op te halen bij het fietsdepot in Zaandam (U treft de adresgegevens op het aanvraagformulier in de bijlage).
+PF4.docx	3	0	Uitsluitend na overleg van het bijgevoegde formulier, kunt u de fiets in ontvangst nemen.
+PF4.docx	3	1	Wij wijzen u er op dat u zelf geen fiets kunt uitkiezen.
+PF4.docx	3	2	Het fietsdepot besluit welke fiets aan u toegewezen wordt.
+PF4.docx	4	0	De fietsen die beschikbaar worden gesteld zijn niet voorzien van een slot.
+PF4.docx	5	0	Heeft u nog vragen?
+PF4.docx	6	0	Indien u na het lezen van deze informatie nog vragen heeft, dan kunt u van maandag tot en met vrijdag contact opnemen met het team Maatschappelijke Participatie, bereikbaar van 08:30 uur tot 11:30 uur op telefoonnummer 075-6512100.
+PF4.docx	8	0	Met vriendelijk groet,

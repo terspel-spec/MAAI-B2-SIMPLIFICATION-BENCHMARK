@@ -1,0 +1,16 @@
+file	line_index	sentence_index	sentence
+PF3.docx	0	0	Op 8 november 2024 heeft u een bijdrage aangevraagd uit het seniorenparticipatiefonds van de gemeente Oostzaan.
+PF3.docx	1	0	U komt in aanmerking voor een bijdrage van € 100,00 uit het seniorenparticipatiefonds.
+PF3.docx	1	1	Het bedrag wordt binnen 8 weken aan u overgemaakt.
+PF3.docx	2	0	Heeft u nog vragen?
+PF3.docx	3	0	Indien u na het lezen van deze informatie nog vragen heeft, dan kunt u van maandag tot en met donderdag contact opnemen met het team Maatschappelijke Participatie, bereikbaar van 08:30 uur tot 11:30 uur op telefoonnummer 075-6512100.
+PF3.docx	4	0	Met vriendelijke groet,
+PF3.docx	5	0	namens burgemeester en wethouders van Oostzaan,
+PF3.docx	6	0	W.
+PF3.docx	6	1	Kuipers
+PF3.docx	7	0	Afdelingshoofd Samenleving
+PF3.docx	9	0	Niet mee eens?
+PF3.docx	10	0	Als u het niet eens bent met dit besluit, kunt u een gemotiveerd bezwaarschrift schrijven aan het college van burgemeester en wethouders van de Oostzaan, postbus 20, 1530 AA Wormer.
+PF3.docx	11	0	U moet het bezwaarschrift hebben ingediend binnen 6 weken na de dag waarop de beschikking is verstuurd.
+PF3.docx	12	0	Het bezwaarschrift zal tenminste moeten bevatten: -uw naam, adres en geboortedatum -een dagtekening
+PF3.docx	13	0	-een omschrijving van het besluit waartegen u bezwaar maakt -de gronden waarom u het niet eens bent met de beslissing

@@ -1,0 +1,23 @@
+file	line_index	sentence_index	sentence
+schuldhulp3.docx	0	0	U hebt op **Datum aanvraag hulpverlening** een aanvraag Schuldregeling bij de gemeente **Gemeente** gedaan.
+schuldhulp3.docx	0	1	Met deze aanvraag Schuldregeling vraagt u om toelating tot de schuldhulpverlening.
+schuldhulp3.docx	0	2	Dit doet u op grond van de Wet gemeentelijke schuldhulpverlening (Wgs).
+schuldhulp3.docx	1	0	De door u verstrekte informatie en ingeleverde gegevens zijn onvoldoende om uw aanvraag te kunnen beoordelen.
+schuldhulp3.docx	1	1	Daarom krijgt u de kans om de aanvraag aan te vullen.
+schuldhulp3.docx	1	2	Wilt u uw aanvraag Schuldregeling binnen **Termijn in dagen** dagen met onderstaande gegevens en/of informatie aanvullen?
+schuldhulp3.docx	1	3	Vervolgens beoordelen wij of u wordt toegelaten tot de schuldhulpverlening.
+schuldhulp3.docx	2	0	Ontbrekende informatie
+schuldhulp3.docx	3	0	ALLE ZAKEN DIE NODIG ZIJN OM TE BEOORDELEN OF IEMAND WORDT TOEGELATEN (dat kan dus wat anders zijn dan de zaken die je nodig hebt om de aanvraag door te zetten naar Kredietbank Nederland).
+schuldhulp3.docx	4	0	Voorbeelden zijn:
+schuldhulp3.docx	5	0	Uitschrijving KvK
+schuldhulp3.docx	6	0	Legitimatiebewijs/verblijfsstatus
+schuldhulp3.docx	7	0	Levert u de gegevens niet in binnen de gestelde termijn?
+schuldhulp3.docx	7	1	Dan kunnen wij uw aanvraag Schuldregeling niet beoordelen en zullen wij uw aanvraag Schuldregeling namens het college van burgemeester en wethouders van de gemeente **Gemeente** buiten behandeling laten.
+schuldhulp3.docx	7	2	Dit doen wij op grond van artikel 4:5, eerste lid, aanhef en onderdeel c van de Algemene wet bestuursrecht.
+schuldhulp3.docx	9	0	Heeft u nog vragen?
+schuldhulp3.docx	10	0	Als u na het lezen van deze informatie nog vragen heeft, dan kunt u contact opnemen met het team Schuldhulpverlening, dagelijks telefonisch bereikbaar op telefoonnummer 075-6512100.
+schuldhulp3.docx	11	0	Met vriendelijke groeten,
+schuldhulp3.docx	12	0	Burgemeester en Wethouders van de gemeente **Gemeente**
+schuldhulp3.docx	13	0	Namens dezen,
+schuldhulp3.docx	14	0	**user.firstName** **user.lastName**
+schuldhulp3.docx	15	0	Schuldhulpverlener

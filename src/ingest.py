@@ -16,10 +16,10 @@ def extract_text_from_markdown(file_path):
             with open(file_path, "r", encoding="latin-1") as f:
                 return f.read()
         except Exception as e:
-            print(f"⚠️ Error reading Markdown {file_path}: {e}")
+            print(f"Error reading Markdown {file_path}: {e}")
             return ""
     except Exception as e:
-        print(f"⚠️ Error reading Markdown {file_path}: {e}")
+        print(f"Error reading Markdown {file_path}: {e}")
         return ""
 
 
@@ -35,7 +35,7 @@ def extract_text_from_pdf(file_path):
                 text += f"\n[Page {page_num + 1}]\n{page_text}\n"
         return text
     except Exception as e:
-        print(f"⚠️ Error reading PDF {file_path}: {e}")
+        print(f"Error reading PDF {file_path}: {e}")
         return ""
 
 
@@ -57,7 +57,7 @@ def extract_text_from_docx(file_path):
                 text += "\n"
         return text
     except Exception as e:
-        print(f"⚠️ Error reading DOCX {file_path}: {e}")
+        print(f"Error reading DOCX {file_path}: {e}")
         return ""
 
 
@@ -72,10 +72,10 @@ def extract_text_from_txt(file_path):
             with open(file_path, "r", encoding="latin-1") as f:
                 return f.read()
         except Exception as e:
-            print(f"⚠️ Error reading TXT {file_path}: {e}")
+            print(f"Error reading TXT {file_path}: {e}")
             return ""
     except Exception as e:
-        print(f"⚠️ Error reading TXT {file_path}: {e}")
+        print(f"Error reading TXT {file_path}: {e}")
         return ""
 
 
@@ -92,62 +92,61 @@ def load_document(file_path):
     if file_ext == ".txt":
         text = extract_text_from_txt(file_path)
     elif file_ext == ".pdf":
-        print(f"📄 Reading PDF: {filename}")
+        print(f"Reading PDF: {filename}")
         text = extract_text_from_pdf(file_path)
     elif file_ext == ".docx":
-        print(f"📋 Reading DOCX: {filename}")
+        print(f"Reading DOCX: {filename}")
         text = extract_text_from_docx(file_path)
     elif file_ext == ".md":
-        print(f"📝 Reading Markdown: {filename}")
+        print(f"Reading Markdown: {filename}")
         text = extract_text_from_markdown(file_path)
     else:
-        print(f"⚠️ Unsupported file format: {filename}")
+        print(f"Unsupported file format: {filename}")
         return None
     
     if text.strip():
         return {"text": text, "source": filename}
     else:
-        print(f"⚠️ No text extracted from {filename}")
+        print(f"No text extracted from {filename}")
         return None
 
 
-def ingest_data(fresh=True):
+def ingest_data(fresh=None):
     """
     Ingest documents from data/raw/ and data/markdown/ into ChromaDB.
     Supports: .txt, .pdf, .docx, .md (markdown)
     
     Args:
-        fresh (bool): If True, delete existing collection and rebuild. Default True.
+        fresh (bool | None): If True, delete existing collection and rebuild.
+            If None, read from INGEST_FRESH (default False).
     """
-    # Ensure directories exist
+    if fresh is None:
+        fresh = os.getenv("INGEST_FRESH", "false").strip().lower() in {"1", "true", "yes"}
+
     for dir_path in [DATA_DIR, os.path.join(os.path.dirname(DATA_DIR), "markdown")]:
         if not os.path.exists(dir_path):
             os.makedirs(dir_path)
-            print(f"📁 Created {dir_path}")
+            print(f"Created {dir_path}")
     
-    # 1. Setup Database
-    print(f"🔗 Connecting to ChromaDB at {DB_DIR}...")
+    print(f"Connecting to ChromaDB at {DB_DIR}...")
     client = chromadb.PersistentClient(path=DB_DIR)
     ef = embedding_functions.DefaultEmbeddingFunction()
     
-    # Delete old collection if fresh=True
     if fresh:
         try:
             client.delete_collection("rag_benchmark")
-            print("🔄 Cleared existing vector database")
+            print("Cleared existing vector database")
         except:
             pass
     
     collection = client.get_or_create_collection(name="rag_benchmark", embedding_function=ef)
 
-    # 2. Load documents from both directories
-    print(f"📂 Loading documents from data sources...")
+    print("Loading documents from data sources...")
     documents = []
     supported_extensions = (".txt", ".pdf", ".docx", ".md")
     
-    # Scan data/raw/
     if os.path.exists(DATA_DIR):
-        print(f"  📂 Scanning {DATA_DIR}...")
+        print(f"  Scanning {DATA_DIR}...")
         for filename in os.listdir(DATA_DIR):
             if filename.lower().endswith(supported_extensions):
                 file_path = os.path.join(DATA_DIR, filename)
@@ -155,10 +154,9 @@ def ingest_data(fresh=True):
                 if doc:
                     documents.append(doc)
     
-    # Scan data/markdown/
     markdown_dir = os.path.join(os.path.dirname(DATA_DIR), "markdown")
     if os.path.exists(markdown_dir):
-        print(f"  📂 Scanning {markdown_dir}...")
+        print(f"  Scanning {markdown_dir}...")
         for filename in os.listdir(markdown_dir):
             if filename.lower().endswith(supported_extensions):
                 file_path = os.path.join(markdown_dir, filename)
@@ -167,15 +165,14 @@ def ingest_data(fresh=True):
                     documents.append(doc)
     
     if not documents:
-        print("⚠️ No supported documents found")
+        print("No supported documents found")
         print(f"   Place files in:")
         print(f"     - {DATA_DIR}")
         print(f"     - {markdown_dir}")
         print(f"   Supported formats: .txt, .pdf, .docx, .md")
         return
 
-    # 3. Splitten en Opslaan
-    print(f"✂️ Splitting {len(documents)} documents into chunks...")
+    print(f"Splitting {len(documents)} documents into chunks...")
     splitter = RecursiveCharacterTextSplitter(
         chunk_size=CHUNK_SIZE, 
         chunk_overlap=CHUNK_OVERLAP
@@ -193,13 +190,13 @@ def ingest_data(fresh=True):
             total_chunks += 1
 
     if texts:
-        print(f"📦 Storing {total_chunks} chunks in ChromaDB...")
-        collection.add(ids=ids, documents=texts, metadatas=metas)
-        print(f"✅ Successfully ingested {len(documents)} documents ({total_chunks} chunks)!")
+        print(f"Storing {total_chunks} chunks in ChromaDB...")
+        collection.upsert(ids=ids, documents=texts, metadatas=metas)
+        print(f"Successfully ingested {len(documents)} documents ({total_chunks} chunks).")
     else:
-        print("❌ No chunks created from documents")
+        print("No chunks created from documents")
 
 
 if __name__ == "__main__":
-    ingest_data(fresh=True)
+    ingest_data(fresh=None)
 

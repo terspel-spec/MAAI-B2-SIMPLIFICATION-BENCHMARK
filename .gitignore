@@ -39,9 +39,11 @@ data/raw/*
 data/vectordb/
 data/output/
 data/markdown/
+data/output - Copy/
 
 # ChromaDB
 *.db
+*.sqlite3
 
 # OS
 .DS_Store

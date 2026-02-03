@@ -1,0 +1,49 @@
+file	line_index	sentence_index	sentence
+WMO7.docx	0	0	Na de melding van uw ondersteuningsvraag is in samenspraak met u een onderzoek gedaan door de gemeente Wormerland.
+WMO7.docx	0	1	Op basis van het gesprek dat wij met u hebben gevoerd, is het ondersteuningsplan opgesteld.
+WMO7.docx	0	2	In het ondersteuningsplan staan de afspraken die met u zijn gemaakt met betrekking tot uw ondersteuningsvraag.
+WMO7.docx	1	0	Indien u zelf een persoonlijk plan heeft opgesteld, dan is de inhoud daarvan verwerkt in dit ondersteuningsplan.
+WMO7.docx	2	0	Akkoordverklaring
+WMO7.docx	3	0	Als u akkoord gaat met de afspraken in het ondersteuningsplan, kunt u dit aangeven door deze te ondertekenen en binnen vijf werkdagen terug te sturen.
+WMO7.docx	3	1	U ontvangt dan zo spoedig mogelijk uw beschikking van de gemeente Zaanstad.
+WMO7.docx	4	0	Bij tekenen voor gezien geeft u op de laatste pagina aan waarom u niet akkoord gaat met het ondersteuningsplan.
+WMO7.docx	4	1	U kunt een afwijkende aanvraag aangeven op de laatste pagina.
+WMO7.docx	4	2	U ontvangt op basis van hetgeen u aanvraagt een besluit van de gemeente Zaanstad.
+WMO7.docx	5	0	Eigen bijdrage bij WMO voorzieningen
+WMO7.docx	6	0	Op grond van het Besluit Voorzieningen Maatschappelijke Ondersteuning wordt aan u een eigen bijdrage opgelegd.
+WMO7.docx	6	1	De omvang van de eigen bijdrage wordt vastgesteld door het Centraal Administratie Kantoor (CAK).
+WMO7.docx	6	2	De duur van de periode waarover eigen bijdrage in rekening wordt gebracht is afhankelijk van de hoogte van de kostprijs van de voorziening en de hoogte van uw inkomen en vermogen.
+WMO7.docx	7	0	Met de rekenhulp van het CAK (www.hetcak.nl) kunt u de eigen bijdrage ook berekenen.
+WMO7.docx	7	1	Via het CAK wordt u geïnformeerd over de omvang en inning van de eigen bijdrage.
+WMO7.docx	8	0	Vragen?
+WMO7.docx	9	0	Met vriendelijke groet,
+WMO7.docx	10	0	J.P.
+WMO7.docx	10	1	Breukel
+WMO7.docx	11	0	Directeur
+WMO7.docx	13	0	Ondersteuningsplan
+WMO7.docx	14	0	Contactpersoon
+WMO7.docx	15	0	Gespreksverslag
+WMO7.docx	16	0	Uw ondersteuningsvraag
+WMO7.docx	17	0	Beschrijf hier de ondersteuningsvraag van de aanvrager.
+WMO7.docx	18	0	Onderzoek aan de hand van leefgebieden
+WMO7.docx	19	0	Analyse behandelaar
+WMO7.docx	20	0	Beschrijf hier de analyse van de behandelaar wanneer deze aanwezig en ook van toepassing is.
+WMO7.docx	21	0	Eigen kracht (wat heeft cliënt zelf al gedaan?)
+WMO7.docx	22	0	Beschrijf hier wat de cliënt zelf al heeft gedaan.
+WMO7.docx	23	0	Conclusie
+WMO7.docx	24	0	Beschrijf hier de conclusie van het ondersteuningsplan.
+WMO7.docx	25	0	Indicatie
+WMO7.docx	26	0	Voorziening:
+WMO7.docx	27	0	Leveringsvorm:
+WMO7.docx	28	0	Ingangsdatum:
+WMO7.docx	29	0	Einddatum:
+WMO7.docx	30	0	Leverancier:
+WMO7.docx	31	0	Evaluatie
+WMO7.docx	32	0	Na drie en negen maanden, na het afgeven van de indicatie, nemen wij contact met u en uw begeleiding op om te bespreken of de ingezette voorziening passend is en er gewerkt wordt aan de doelen die zijn opgesteld.
+WMO7.docx	33	0	Hoe gaat het verder?
+WMO7.docx	34	0	We hebben afgesproken dat wij uw aanvraag bespreken met de Wmo van gemeente Zaanstad.
+WMO7.docx	34	1	Zaanstad is Centrumgemeente in de regio en stelt de indicaties voor beschermd wonen voor gemeente Wormerland.
+WMO7.docx	36	0	Onder plan van aanpak
+WMO7.docx	37	0	Wij gaan ervan uit dat uw begeleiders van ‘NAAM BESCHERMD WONEN PLEK’ de ondersteuningsvragen concretiseren en hierop de doelstellingen Smart formuleren, zodat wij deze tijdens de evaluatiemomenten na drie en negen maanden kunnen evalueren.
+WMO7.docx	37	1	Wij nemen hiervoor contact met uw contactpersoon op.
+WMO7.docx	40	0	Onderstaand deel alleen invullen als u niet akkoord gaat met dit ondersteuningsplan.

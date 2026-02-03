@@ -1,0 +1,10 @@
+file	line_index	sentence_index	sentence
+PW13.docx	0	0	Verklaring intrekking aanvraag
+PW13.docx	1	0	Geachte heer/mevrouw,
+PW13.docx	2	0	Hierbij trek ik **Naam client**, mijn aanvraag voor een uitkering ingevolge de Participatiewet (PW) van **Datum aanvraag** in.
+PW13.docx	3	0	Reden intrekking: **Reden intrekking**
+PW13.docx	4	0	Met vriendelijke groet,
+PW13.docx	5	0	**Naam client**
+PW13.docx	6	0	Handtekening cliënt:
+PW13.docx	7	0	Datum: Plaats:
+PW13.docx	8	0	**datum ondertekening** **Plaatsnaam**

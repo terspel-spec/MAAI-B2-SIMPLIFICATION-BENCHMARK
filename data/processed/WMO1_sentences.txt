@@ -1,0 +1,90 @@
+file	line_index	sentence_index	sentence
+WMO1.docx	0	0	Geachte mevrouw De Vries-Jansen,
+WMO1.docx	1	0	Op [ ] hebben wij met u een gesprek gehad.
+WMO1.docx	1	1	Op 1 januari 2019 vroeg u een woonvoorziening aan om zonder belemmeringen in uw huis te kunnen wonen.
+WMO1.docx	1	2	In deze brief leest u ons besluit.
+WMO1.docx	2	0	Wat hebben wij besloten?
+WMO1.docx	3	0	U krijgt een voorziening.
+WMO1.docx	3	1	Dit betekent dat u gebruik maakt van de voorziening en dat deze eigendom blijft van de gemeente Wormerland.
+WMO1.docx	3	2	Dit is bepaald op basis van artikel 8 van de Verordening maatschappelijke ondersteuning gemeente Wormerland 2020.
+WMO1.docx	4	0	Waarom hebben wij dit besloten?
+WMO1.docx	5	0	Tijdens het gesprek is gebleken dat De toelichting....
+WMO1.docx	5	1	Algemene voorzieningen kunnen niet (voldoende) oplossing bieden voor uw woonprobleem.
+WMO1.docx	6	0	Door gebruik te maken van een voorziening bent u in staat om zonder belemmeringen in uw woning te blijven wonen.
+WMO1.docx	7	0	Hoe gaat het verder?
+WMO1.docx	8	0	Aan de firma Medipoint is opdracht gegeven tot passing, selectie en levering van de voorziening over te gaan.
+WMO1.docx	8	1	Dit heeft inmiddels plaatsgevonden.
+WMO1.docx	9	0	Gemeente Wormerland heeft een onderhoudscontract afgesloten met de firma Medipoint.
+WMO1.docx	9	1	Uw voorziening wordt jaarlijks gecontroleerd volgens een algemene onderhoudslijst.
+WMO1.docx	9	2	Indien de voorziening tussentijds gerepareerd moet worden, kunt u rechtstreeks contact opnemen met de firma Medipoint.
+WMO1.docx	10	0	Het telefoonnummer van de servicelijn voor reparatie en onderhoud: 088–1020202.
+WMO1.docx	11	0	Hoeveel betaalt u per maand?
+WMO1.docx	12	0	U betaalt een maximale eigen bijdrage van € 21 per maand.
+WMO1.docx	12	1	Dit staat in artikel 1 van Besluit maatschappelijke ondersteuning gemeente Wormerland 2025.
+WMO1.docx	12	2	De eigen bijdrage kan in de toekomst aangepast of geïndexeerd worden.
+WMO1.docx	12	3	Dit staat in artikel 2.1.4a en 2.1.4b van de Wmo 2015.
+WMO1.docx	12	4	Het CAK zal u hierover bijtijds een brief sturen, wij sturen u hiervoor geen nieuwe beschikking.
+WMO1.docx	13	0	Maken meer personen in uw huishouden gebruik van een Wmo voorziening?
+WMO1.docx	13	1	Dan betaalt u samen € 21 per maand.
+WMO1.docx	13	2	U betaalt de eigen bijdrage zolang u gebruik maakt van Wmo ondersteuning.
+WMO1.docx	13	3	U betaalt nooit meer dan de kostprijs van een maatwerkvoorziening.
+WMO1.docx	14	0	Er zijn uitzonderingen: bent u getrouwd of heeft u een partner en heeft minimaal één van u nog niet de AOW-leeftijd bereikt?
+WMO1.docx	14	1	Dan betaalt u geen eigen bijdrage voor de Wmo.
+WMO1.docx	14	2	U betaalt ook geen eigen bijdrage voor de Wmo als u al een bijdrage betaalt voor de Wet langdurige zorg (Wlz).
+WMO1.docx	15	0	Het CAK (Centraal Administratie Kantoor) int deze bijdrage voor gemeente Wormerland.
+WMO1.docx	15	1	U ontvangt een brief van het CAK met uitleg.
+WMO1.docx	15	2	Het CAK stuurt u ook elke maand een factuur.
+WMO1.docx	16	0	Het CAK (Centraal Administratie Kantoor) int deze bijdrage voor gemeente Wormerland.
+WMO1.docx	16	1	U ontvangt een brief van het CAK met uitleg.
+WMO1.docx	16	2	Het CAK stuurt u ook elke maand een factuur.
+WMO1.docx	17	0	De daadwerkelijke kosten voor deze maatwerkvoorziening bedragen € [] per jaar.
+WMO1.docx	18	0	Belangrijk
+WMO1.docx	19	0	Uw situatie kan veranderen.
+WMO1.docx	19	1	U bent verplicht ons altijd alle informatie te geven, die van belang is voor uw recht op deze voorziening.
+WMO1.docx	19	2	Wijzigingen in uw omstandigheden, zoals bijvoorbeeld een verhuizing of veranderingen in uw persoonlijke situatie, moeten daarom altijd en zo snel mogelijk aan ons worden doorgegeven.
+WMO1.docx	20	0	Het gebruik van uw voorziening wordt elke vijf jaar met u geëvalueerd.
+WMO1.docx	20	1	Wij nemen hierover contact met u op.
+WMO1.docx	21	0	Wat mag u niet doen?
+WMO1.docx	22	0	U gebruikt de Hulp bij het huishouden (HH1) zelf.
+WMO1.docx	22	1	U mag de voorziening niet:
+WMO1.docx	23	0	verkopen;
+WMO1.docx	24	0	verpanden;
+WMO1.docx	25	0	aan iemand uitlenen.
+WMO1.docx	26	0	Heeft of maakt u schulden?
+WMO1.docx	26	1	U mag geen beslag laten leggen op de Hulp bij het huishouden (HH1).
+WMO1.docx	27	0	Wanneer kunnen wij dit besluit weer intrekken?
+WMO1.docx	28	0	Wij kunnen het besluit om u een losse woonvoorziening te verstrekken weer intrekken.
+WMO1.docx	28	1	Dit kan als:
+WMO1.docx	29	0	u niet meer voldoet aan de voorwaarden om in aanmerking te komen voor een losse woonvoorziening;
+WMO1.docx	30	0	blijkt dat u ons onjuiste of onvolledige informatie heeft gegeven, waardoor wij een verkeerde beslissing hebben genomen;
+WMO1.docx	31	0	de losse woonvoorziening niet langer toereikend blijkt te zijn;
+WMO1.docx	32	0	blijkt dat u de losse woonvoorziening niet langer nodig heeft of er geen gebruik meer van maakt.
+WMO1.docx	33	0	Persoonlijke gegevens
+WMO1.docx	34	0	De gemeente verwerkt persoonlijke gegevens zoals dat staat beschreven in de Wmo 2015 en de AVG (artikel 6, lid 1e).
+WMO1.docx	34	1	Wij zullen deze gegevens niet langer bewaren dan noodzakelijk.
+WMO1.docx	34	2	Voor meer informatie kijkt u op , zoekterm “privacy”.
+WMO1.docx	35	0	Bezwaar
+WMO1.docx	36	0	Bent u het niet eens met dit besluit?
+WMO1.docx	36	1	Neem dan contact met de kwaliteitsmedewerker van het team Wmo.
+WMO1.docx	36	2	Wij bespreken de situatie met u en zoeken samen naar een oplossing.
+WMO1.docx	37	0	U kunt ons op werkdagen bereiken van 8:30 tot 11:30 uur op telefoonnummer
+WMO1.docx	38	0	075-651 21 00 of via .
+WMO1.docx	39	0	Wij gaan er vanuit dat wij telefonisch met u tot een oplossing kunnen komen.
+WMO1.docx	39	1	Mocht dit toch niet lukken, dan kunt u een bezwaar indienen.
+WMO1.docx	39	2	Let op, dit kan alleen schriftelijk en binnen zes weken na ontvangst van de beschikking.
+WMO1.docx	39	3	In het bezwaarschrift zet u:
+WMO1.docx	40	0	een beschrijving van het besluit waar u bezwaar tegen maakt;
+WMO1.docx	41	0	waarom u het niet eens bent met het besluit;
+WMO1.docx	42	0	briefdatum, uw naam, adres en handtekening;
+WMO1.docx	43	0	als iemand anders namens u bezwaar indient, stuurt u een machtiging mee waarin u deze persoon toestemming geeft om u te vertegenwoordigen in de bezwaarprocedure.
+WMO1.docx	44	0	Stuur ook altijd een kopie mee van het besluit waartegen u bezwaar maakt.
+WMO1.docx	44	1	Het gemotiveerde bezwaarschrift kunt u afgeven aan de balie van het gemeentehuis, of opsturen naar Burgemeester en wethouders, postbus 20, 1530 AA Wormer.
+WMO1.docx	45	0	Vragen
+WMO1.docx	46	0	Heeft u vragen?
+WMO1.docx	46	1	Neemt u dan gerust contact met ons op.
+WMO1.docx	46	2	U kunt ons bereiken op werkdagen van 8.30 uur tot 11.30 uur op telefoonnummer 075-651 2100.
+WMO1.docx	47	0	Met vriendelijke groet,
+WMO1.docx	48	0	Namens burgemeester en wethouders van Wormerland
+WMO1.docx	51	0	W.
+WMO1.docx	51	1	Kuipers
+WMO1.docx	52	0	Afdelingshoofd Samenleving

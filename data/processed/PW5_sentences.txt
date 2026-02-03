@@ -1,0 +1,45 @@
+file	line_index	sentence_index	sentence
+PW5.docx	0	0	Geachte mevrouw, mijnheer,
+PW5.docx	1	0	Dossiernummer/ Kenmerk: (invulveld)
+PW5.docx	2	0	Executoriaal beslag gelegd op: (invulveld)
+PW5.docx	3	0	Saldo beslag € (invulveld)
+PW5.docx	4	0	VERKLARING DERDENBESLAG
+PW5.docx	5	0	Formulier als bedoeld in art.
+PW5.docx	5	1	475, lid 2 van het Wetboek van Burgerlijke Rechtsvordering
+PW5.docx	7	0	Op de datum als vermeld aan het hoofd van het proces-verbaal;
+PW5.docx	8	0	betekend door
+PW5.docx	9	0	(Invulveld) Naam medewerker deurwaardes kantoor
+PW5.docx	10	0	Adres deurwaarderskantoor
+PW5.docx	11	0	Plaatsnaam
+PW5.docx	12	0	Telefoonnummer
+PW5.docx	14	0	Op verzoek van schuldeiser (invulveld)
+PW5.docx	16	0	ten laste van (klant naam/ invulveld)
+PW5.docx	17	0	wonende te (adres/ invulveld) Oostzaan/ Wormerland
+PW5.docx	19	0	betreffende een derdenbeslag gelegd onder de derde:
+PW5.docx	20	0	Gemeente Wormerland/ Oostzaan (keuze)
+PW5.docx	21	0	Afdeling Maatschappelijke Participatie
+PW5.docx	22	0	Postbus 20
+PW5.docx	23	0	1530 AA Wormer
+PW5.docx	24	0	Zijnde de ondergetekende, die verklaart:
+PW5.docx	25	0	dat er tussen ondergetekende en de schuldenaar een rechtsverhouding bestaat, uit hoofde waarvan de schuldenaar op het tijdstip van het beslag nog iets van de ondergetekende had te vorderen, nu heeft te vorderen of nog te vorderen kan krijgen.
+PW5.docx	26	0	Deze rechtsverhouding betreft een sociale uitkering of andere uitkering.
+PW5.docx	28	0	Specificatie
+PW5.docx	29	0	Netto uitkering per maand incl.
+PW5.docx	29	1	VT € (INVULVELD)
+PW5.docx	30	0	Beslagvrije voet (incl VT) € (INVULVELD -/-
+PW5.docx	31	0	--------------------
+PW5.docx	33	0	Zodat onder het beslag valt € Berekening/ invulveld
+PW5.docx	34	0	Op grond van rechtspraak is onze wijze van afdracht van beslag gewijzigd met ingang van 1 juni 2024.
+PW5.docx	34	1	Vanaf 1 juni 2024 dragen wij niet langer maandelijks af, maar zullen wij eenmaal per jaar (in de kalendermaand mei) de opgebouwde inhouden aan u uitbetalen.
+PW5.docx	35	0	Bent u een beslagleger waarvoor de uitzonderingspositie geldt, dan betalen wij u gewoon maandelijks uit.
+PW5.docx	36	0	Liggend beslag
+PW5.docx	37	0	Reeds eerder ten laste van de schuldenaar gelegde beslagen, welke nog niet zijn afgedaan:
+PW5.docx	38	0	schuldeiser :
+PW5.docx	39	0	datum beslag :
+PW5.docx	40	0	naam deurwaarder :
+PW5.docx	41	0	vestiging :
+PW5.docx	42	0	Deze verklaring is naar waarheid op (DATUM) afgelegd en via mail verzonden aan de deurwaarder.
+PW5.docx	43	0	In geval van ondertekening van een rechtspersoon of als vertegenwoordiger:
+PW5.docx	44	0	Naam : NAAM
+PW5.docx	45	0	Functie : Medewerker Maatschappelijke Participatie
+PW5.docx	46	0	Ondertekening : (digitale handtekening)

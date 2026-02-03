@@ -1,0 +1,39 @@
+file	line_index	sentence_index	sentence
+schuldhulp2.docx	0	0	U hebt op **datum van aanvraag schuldregeling** een aanvraag Schuldregeling bij de gemeente **Gemeente** gedaan.
+schuldhulp2.docx	0	1	Met deze aanvraag Schuldregeling vraagt u om toelating tot de schuldhulpverlening.
+schuldhulp2.docx	0	2	Dit doet u op grond van de Wet gemeentelijke schuldhulpverlening (Wgs).
+schuldhulp2.docx	1	0	**u heeft geen gebruik gemaakt/onvoldoende gegevens**
+schuldhulp2.docx	2	0	Ons besluit
+schuldhulp2.docx	3	0	Als gevolg van de bovenstaande situatie hebben wij besloten om uw aanvraag om te worden toegelaten tot de gemeentelijke schuldhulpverlening buiten behandeling te stellen.
+schuldhulp2.docx	3	1	Wilt u alsnog worden toegelaten tot de gemeentelijke schuldhulpverlening?
+schuldhulp2.docx	3	2	Dan moet u opnieuw een aanvraag Schuldregeling doen.
+schuldhulp2.docx	4	0	Niet mee eens?
+schuldhulp2.docx	5	0	Bent u het niet eens met dit besluit?
+schuldhulp2.docx	5	1	Dan kunt u bezwaar maken door het indienen van een bezwaarschrift volgens de bepalingen van de Algemene wet bestuursrecht.
+schuldhulp2.docx	5	2	Het is belangrijk dat u het bezwaarschrift binnen zes weken na de verzenddatum van dit besluit verstuurt.
+schuldhulp2.docx	5	3	Zo voorkomt u dat de gemeente **Gemeente** het bezwaarschrift niet meer in behandeling kan nemen.
+schuldhulp2.docx	5	4	Vergeet niet om het bezwaarschrift te ondertekenen.
+schuldhulp2.docx	6	0	Het bezwaarschrift kunt u sturen naar:
+schuldhulp2.docx	7	0	College van burgemeester en wethouders van de gemeente **Gemeente**
+schuldhulp2.docx	8	0	Postbus 20
+schuldhulp2.docx	9	0	1530 AA Wormer
+schuldhulp2.docx	10	0	In het bezwaarschrift zet u:
+schuldhulp2.docx	11	0	Uw naam en adres;
+schuldhulp2.docx	12	0	De datum van uw bezwaarschrift;
+schuldhulp2.docx	13	0	Een omschrijving van het besluit waartegen u bezwaar maakt;
+schuldhulp2.docx	14	0	Waarom u het niet eens bent met het besluit.
+schuldhulp2.docx	15	0	Uw bezwaar staat de werking van dit besluit niet in de weg.
+schuldhulp2.docx	15	1	Wanneer er sprake is van een spoedeisend belang kunt u de voorzieningenrechter van de rechtbank in Haarlem vragen om de uitvoering van het besluit voorlopig uit te stellen.
+schuldhulp2.docx	15	2	U vraagt dan een voorlopige voorziening aan op grond van artikel 8:81 van de Algemene wet bestuursrecht.
+schuldhulp2.docx	15	3	U kunt dit verzoek sturen naar:
+schuldhulp2.docx	16	0	De voorzieningenrechter van de rechtbank in Haarlem
+schuldhulp2.docx	17	0	Sector Bestuursrecht
+schuldhulp2.docx	18	0	Postbus 1621
+schuldhulp2.docx	19	0	2003 BR Haarlem
+schuldhulp2.docx	20	0	Ook uw verzoekschrift voor een voorlopige voorziening kunt u digitaal indienen.
+schuldhulp2.docx	20	1	Dit kan via http://loket.rechtspraak.nl/bestuursrecht.
+schuldhulp2.docx	20	2	Hiervoor hebt u wel een DigiD (digitale handtekening) nodig.
+schuldhulp2.docx	20	3	Op de website van de rechtbank kunt u lezen hoe dit precies werkt.
+schuldhulp2.docx	21	0	Heeft u nog vragen?
+schuldhulp2.docx	22	0	Als u na het lezen van deze informatie nog vragen heeft, dan kunt u contact opnemen met het team Schuldhulpverlening, dagelijks telefonisch bereikbaar op telefoonnummer 075-6512100.
+schuldhulp2.docx	23	0	**Ondertekening tussencorrespondentie door medewerker**

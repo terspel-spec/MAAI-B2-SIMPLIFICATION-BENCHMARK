@@ -1,0 +1,21 @@
+file	line_index	sentence_index	sentence
+PW7.docx	1	0	HERONDERZOEK PARTICIPATIEWET (PW)
+PW7.docx	2	0	Datum heronderzoek: dinsdag-07-01-2025
+PW7.docx	3	0	Let op: een inwonende partner van één van uw kind(eren) word(t)(en) gelijk gesteld aan een kind.
+PW7.docx	3	1	Ook deze gegevens invullen.
+PW7.docx	4	0	Is er met één van de medebewoners een huurovereenkomst* afgesloten.
+PW7.docx	5	0	Nee
+PW7.docx	6	0	Ja, hoogte huur: € per maand
+PW7.docx	7	0	U dient hiervan een huurovereenkomst en betalingsbewijzen bij te voegen
+PW7.docx	9	0	Heeft u de afgelopen 3 maanden gesolliciteerd?
+PW7.docx	9	1	Zo ja, neem dan de sollicitaties mee naar het heronderzoek gesprek.
+PW7.docx	10	0	Ruimte voor aanvullende gegevens:
+PW7.docx	11	0	Hierbij verklaar ik dat alle gegevens volledig en naar waarheid zijn ingevuld.
+PW7.docx	11	1	Ik weet dat onvolledige en onjuiste opgave van relevante informatie gevolgen kan hebben voor de verstrekte bijstand in het kader van de Participatiewet.
+PW7.docx	12	0	U bent verplicht om direct alles te melden waarvan u kunt vermoeden dat het van invloed is op het recht op uitkering of de hoogte van de uitkering.
+PW7.docx	12	1	Ook moet u de medewerking verlenen die nodig is om de wet uit te kunnen voeren.
+PW7.docx	12	2	De inlichtingenverplichting en de verplichting om mee te werken aan het onderzoek zijn opgenomen in artikel 17 van de Participatiewet.
+PW7.docx	13	0	Plaats: Datum:
+PW7.docx	14	0	________________________________ ________________________________
+PW7.docx	15	0	Handtekening cliënt Handtekening echtgeno(o)t(e)/partner
+PW7.docx	16	0	________________________________ ________________________________

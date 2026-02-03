@@ -1,0 +1,21 @@
+file	line_index	sentence_index	sentence
+Overig2.docx	0	0	Geachte mevrouw De Vries-Jansen,
+Overig2.docx	1	0	Op 1 januari 2019 heeft u een melding gedaan op het gebied van [].
+Overig2.docx	2	0	Deze melding deed u op grond van de Wet maatschappelijke ondersteuning (Wmo).
+Overig2.docx	4	0	Conclusies onderzoek en verdere afspraken
+Overig2.docx	5	0	Uit [] onderzoek op [] is gebleken dat []
+Overig2.docx	6	0	Er is afgesproken dat [].
+Overig2.docx	7	0	Uw melding wordt niet verder behandeld.
+Overig2.docx	8	0	Persoonlijke gegevens
+Overig2.docx	9	0	De gemeente verwerkt persoonlijke gegevens zoals dat staat beschreven in de Wmo 2015 en de AVG (artikel 6, lid 1e).
+Overig2.docx	9	1	Wij zullen deze gegevens niet langer bewaren dan noodzakelijk.
+Overig2.docx	9	2	Voor meer informatie kijkt u op , zoekterm “privacy”.
+Overig2.docx	10	0	Vragen
+Overig2.docx	11	0	Heeft u vragen?
+Overig2.docx	11	1	Neemt u dan gerust contact met ons op.
+Overig2.docx	11	2	U kunt ons bereiken op werkdagen van 8.30 uur tot 11.30 uur op telefoonnummer 075-651 2100.
+Overig2.docx	12	0	Met vriendelijke groet,
+Overig2.docx	13	0	Namens burgemeester en wethouders van Wormerland
+Overig2.docx	16	0	W.
+Overig2.docx	16	1	Kuipers
+Overig2.docx	17	0	Afdelingshoofd Samenleving

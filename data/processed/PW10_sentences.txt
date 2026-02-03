@@ -1,0 +1,40 @@
+file	line_index	sentence_index	sentence
+PW10.docx	0	0	Op 1 januari 2025 heeft u een intakegesprek gehad.
+PW10.docx	0	1	Tijdens het gesprek had u niet alle gevraagde bewijsstukken meegenomen (artikel 17 Participatiewet).
+PW10.docx	1	0	Opschorting beslistermijn aanvraag:
+PW10.docx	2	0	Omdat u de bewijsstukken niet heeft meegenomen, kunnen wij uw aanvraag nog niet beoordelen.
+PW10.docx	2	1	Ingevolge artikel 54 lid 1 Participatiewet wordt de beslistermijn op uw aanvraag opgeschort met ingang van 10 februari 2025.
+PW10.docx	3	0	Hersteltermijn
+PW10.docx	4	0	Wij stellen u in de gelegenheid om uw verzuim te herstellen.
+PW10.docx	4	1	Wij verzoeken u de gevraagde bewijsstukken vóór 10 februari 2025 in te leveren.
+PW10.docx	5	0	Het betreft de volgende bewijsstukken:
+PW10.docx	6	0	TEST TEST TEST
+PW10.docx	7	0	Indien u niet meer in het bezit bent van de bewijsstukken dient u deze op te vragen.
+PW10.docx	8	0	U kunt de stukken als volgt inleveren:
+PW10.docx	9	0	Bij de receptie;
+PW10.docx	10	0	Per post, u kunt gebruik maken van bijgevoegde retourenveloppe;
+PW10.docx	11	0	Mailen naar wiz@over-gemeenten.nl t.a.v.
+PW10.docx	11	1	TEST;
+PW10.docx	12	0	Uploaden vanuit uw zaak 123456.
+PW10.docx	13	0	Hoe gaat het nu verder?
+PW10.docx	14	0	Indien u de gevraagde bewijsstukken niet of niet tijdig overlegd, wordt uw aanvraag voor een uitkering ingevolge de Participatiewet buiten behandeling gesteld, artikel 4:5 Algemene wet Bestuursrecht (AwB).
+PW10.docx	15	0	Heeft u nog vragen?
+PW10.docx	16	0	Indien u na het lezen van deze informatie nog vragen heeft, dan kunt u van maandag tot en met vrijdag contact opnemen met het team Maatschappelijke Participatie, bereikbaar van 08:30 uur tot 11:30 uur op telefoonnummer 075-6512100.
+PW10.docx	17	0	Hoogachtend,
+PW10.docx	18	0	Namens de burgemeester en wethouders van gemeente Wormerland,
+PW10.docx	19	0	W.
+PW10.docx	19	1	Kuipers
+PW10.docx	20	0	Afdelingshoofd Samenleving
+PW10.docx	21	0	Bijlage: verplichtingen participatiewet
+PW10.docx	24	0	Bijlage hersteltermijn
+PW10.docx	25	0	Verplichtingen
+PW10.docx	26	0	U bent verplicht direct alles te melden wat van invloed kan zijn op uw mogelijkheden om aan het werk te gaan en uw uitkering.
+PW10.docx	26	1	Als u daarvan bewijsstukken heeft, laat u ons die zien.
+PW10.docx	26	2	U verleent ook alle medewerking die nodig is om de wet te kunnen uitvoeren.
+PW10.docx	26	3	Dat is bepaald in artikel 17 Participatiewet.
+PW10.docx	27	0	Wat moet u in ieder geval doen?
+PW10.docx	28	0	Het is de bedoeling dat u zo snel mogelijk (weer) in het eigen onderhoud kan voorzien.
+PW10.docx	28	1	Daarom gelden voor u de volgende verplichtingen:
+PW10.docx	29	0	Als u zich aan uw verplichtingen houdt, voorkomt u dat u over een bepaalde periode geen of een lagere uitkering krijgt.
+PW10.docx	29	1	Wanneer u ons onvoldoende of onjuiste informatie geeft, dan kunt u daarvoor een boete krijgen.
+PW10.docx	29	2	Het geld dat u onterecht heeft gekregen, moet u altijd aan ons terugbetalen.

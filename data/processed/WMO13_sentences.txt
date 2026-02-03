@@ -1,0 +1,27 @@
+file	line_index	sentence_index	sentence
+WMO13.docx	0	0	Geachte meneer/mevrouw,
+WMO13.docx	1	0	Naar aanleiding van ons Wmo gesprek op [datum] sturen we u hierbij het ondersteuningsplan.
+WMO13.docx	2	0	Wij ontvangen graag uw reactie binnen veertien dagen
+WMO13.docx	3	0	Bij het ondersteuningsplan zijn twee ondertekenbladen toegevoegd.
+WMO13.docx	3	1	U kunt hierop uw reactie aangeven.
+WMO13.docx	3	2	U hoeft alleen het ingevulde ondertekenblad terug te sturen.
+WMO13.docx	4	0	U kunt gebruik maken van de bijgevoegde retourenveloppe.
+WMO13.docx	5	0	Het ondersteuningsplan is voor uw eigen administratie.
+WMO13.docx	6	0	Ontbreekt er belangrijke informatie in het ondersteuningsplan?
+WMO13.docx	7	0	U kunt dit invullen op het ondertekenblad.
+WMO13.docx	7	1	Wij zullen deze informatie meenemen in ons onderzoek.
+WMO13.docx	8	0	Heeft u meer tijd nodig?
+WMO13.docx	9	0	Neem dan contact met ons op.
+WMO13.docx	9	1	Wij bespreken samen eventuele vragen die u heeft en we spreken een nieuwe datum af voor uw reactie.
+WMO13.docx	10	0	U kunt ons van maandag tot en met donderdag bereiken van 8:30 tot 11:30 uur op telefoonnummer 075 651 21 00 of via .
+WMO13.docx	11	0	Met vriendelijke groet,
+WMO13.docx	12	0	Namens burgemeester en wethouders van Wormerland
+WMO13.docx	13	0	Team Wmo
+WMO13.docx	15	0	Ondersteuningsplan Maatschappelijke Ondersteuning
+WMO13.docx	16	0	Dit ondersteuningsplan is geschreven met de informatie die u ons verteld heeft tijdens het huisbezoek.
+WMO13.docx	17	0	U leest eerst het Wmo advies, de resultaten en de vervolgstappen.
+WMO13.docx	17	1	Daarna leest u de informatie die wij hebben gebruikt om tot ons advies te komen.
+WMO13.docx	18	0	Let op!
+WMO13.docx	18	1	Dit ondertekenblad is voor uw eigen administratie.
+WMO13.docx	20	0	Let op!
+WMO13.docx	20	1	Stuur dit ondertekenblad ingevuld en ondertekend terug naar de Gemeente.

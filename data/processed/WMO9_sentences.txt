@@ -1,0 +1,36 @@
+file	line_index	sentence_index	sentence
+WMO9.docx	0	0	Geachte mevrouw De Vries-Jansen,
+WMO9.docx	1	0	In augustus hebben wij u een brief gestuurd over uw indicatie voor aanvullend openbaar vervoer (AOV).
+WMO9.docx	1	1	Hierin vertelden wij u dat u een nieuwe pas nodig heeft.
+WMO9.docx	1	2	Wij vroegen u voor
+WMO9.docx	2	0	1 augustus te reageren, wanneer u gebruik wil blijven maken van het AOV.
+WMO9.docx	3	0	Wij hebben geen reactie van u ontvangen.
+WMO9.docx	3	1	Wij gaan er vanuit dat u niet langer gebruikmaakt van het AOV.
+WMO9.docx	3	2	Daarom beëindigen wij uw indicatie per 1 oktober 2022.
+WMO9.docx	3	3	Dit doen wij op grond van artikel 2.3.10, lid 1 onder e van de Wmo 2015.
+WMO9.docx	4	0	Privacy
+WMO9.docx	5	0	De gemeente verwerkt persoonlijke gegevens zoals dat staat beschreven in de Wmo 2015 en de AVG (artikel 6, lid 1e).
+WMO9.docx	5	1	Wij zullen deze gegevens niet langer bewaren dan noodzakelijk.
+WMO9.docx	5	2	Wilt u meer weten over hoe wij dit doen en wat uw rechten op inzage zijn?
+WMO9.docx	5	3	Kijk dan op , zoekterm “privacy”.
+WMO9.docx	6	0	Bezwaar
+WMO9.docx	7	0	Bent u het niet eens met dit besluit?
+WMO9.docx	7	1	Neem dan contact met de kwaliteitsmedewerker van het team Wmo.
+WMO9.docx	7	2	Wij bespreken de situatie met u en zoeken samen naar een oplossing.
+WMO9.docx	8	0	U kunt ons op werkdagen bereiken van 8:30 tot 11:30 uur op telefoonnummer
+WMO9.docx	9	0	075-651 21 00 of via .
+WMO9.docx	10	0	Wij gaan er vanuit dat wij telefonisch met u tot een oplossing kunnen komen.
+WMO9.docx	10	1	Mocht dit toch niet lukken, dan kunt u een bezwaar indienen.
+WMO9.docx	10	2	Let op, dit kan alleen schriftelijk en binnen zes weken na ontvangst van de beschikking.
+WMO9.docx	10	3	In het bezwaarschrift zet u:
+WMO9.docx	11	0	een beschrijving van het besluit waar u bezwaar tegen maakt;
+WMO9.docx	12	0	waarom u het niet eens bent met het besluit;
+WMO9.docx	13	0	briefdatum, uw naam, adres en handtekening;
+WMO9.docx	14	0	als iemand anders namens u bezwaar indient, stuurt u een machtiging mee waarin u deze persoon toestemming geeft om u te vertegenwoordigen in de bezwaarprocedure.
+WMO9.docx	15	0	Stuur ook altijd een kopie mee van het besluit waartegen u bezwaar maakt.
+WMO9.docx	15	1	Het gemotiveerde bezwaarschrift kunt u afgeven aan de balie van het gemeentehuis, of opsturen naar Burgemeester en wethouders, postbus 20, 1530 AA Wormer.
+WMO9.docx	17	0	Vragen
+WMO9.docx	18	0	Heeft u vragen over dit besluit en vindt u het antwoord niet in deze brief?
+WMO9.docx	18	1	Neem dan gerust contact met ons op.
+WMO9.docx	18	2	U kunt ons op werkdagen bereiken van 8:30 tot 11:30 uur op telefoonnummer 075-651 21 00 of via .
+WMO9.docx	19	0	Ondertekening
