@@ -40,6 +40,7 @@ data/vectordb/
 data/output/
 data/markdown/
 data/output - Copy/
+data/*.zip
 
 # ChromaDB
 *.db
